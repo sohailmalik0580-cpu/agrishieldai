@@ -1,0 +1,11 @@
+{
+  "target": "Next-day VIIRS vegetation fire (>=1 hotspot in grid cell)",
+  "train_rows": 210035,
+  "test_rows": 52509,
+  "positive_rate": 0.1423,
+  "roc_auc": 0.9147,
+  "pr_auc": 0.6923,
+  "f1": 0.5997,
+  "balanced_accuracy": 0.7409,
+  "brier_score": 0.0715
+}

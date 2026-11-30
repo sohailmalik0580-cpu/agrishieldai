@@ -1,0 +1,60 @@
+# ============================================================
+# AgriShield AI — .gitignore
+# ============================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================================================
+# Large data files — tracked via Git LFS (see .gitattributes)
+# Comment these out if you set up Git LFS; otherwise they're
+# fully excluded and must be regenerated from scripts.
+# ============================================================
+
+# Raw / intermediate large CSVs (> 10 MB)
+data/pakistan_modeling_dataset.csv
+data/pakistan_air_quality_daily.csv
+data/pakistan_weather_grid_daily.csv
+data/pakistan_cities_features.csv
+combined_data.csv
+
+# Trained model binaries (regenerate with src/train_pakistan.py etc.)
+# models/*.joblib
+
+# ============================================================
+# Always keep these (small, essential)
+# ============================================================
+# data/pakistan_districts_features.parquet  (~13 MB — keep, used by dashboard)
+# data/pakistan_districts_metadata.csv      (~12 KB)
+# data/pakistan_districts.geojson           (~908 KB)
+# data/pakistan_provinces.geojson           (~small)
+# reports/                                  (JSON + CSV evaluation files)
+# models/agrishield_fire_bundle.joblib      (~926 KB — keep)

@@ -1,0 +1,77 @@
+{
+  "scope": "All Pakistan (256 grid cells)",
+  "split_strategy": "stratified_random_80_20",
+  "random_state": 42,
+  "elevated_risk_threshold_pm25_ug_m3": 55.0,
+  "date_range": "2023-01-01 to 2025-12-30",
+  "num_grid_cells": 256,
+  "train_rows": 210240,
+  "test_rows": 52560,
+  "train_elevated_rate": 0.1209,
+  "test_elevated_rate": 0.1209,
+  "classification_models": {
+    "logistic_regression": {
+      "roc_auc": 0.9655103029662936,
+      "pr_auc": 0.8404393384035272,
+      "f1": 0.7415102575294631,
+      "balanced_accuracy": 0.8249577057245426,
+      "brier_score": 0.041734931782174425
+    },
+    "random_forest": {
+      "roc_auc": 0.9743580502641814,
+      "pr_auc": 0.8724807826097768,
+      "f1": 0.767333049766057,
+      "balanced_accuracy": 0.845252949624903,
+      "brier_score": 0.03759829681342848
+    },
+    "xgboost_raw": {
+      "roc_auc": 0.9782274538060733,
+      "pr_auc": 0.8864421420010494,
+      "f1": 0.7885704765078307,
+      "balanced_accuracy": 0.862519602141365,
+      "brier_score": 0.03514580428600311
+    },
+    "xgboost_calibrated": {
+      "roc_auc": 0.9782274538060733,
+      "pr_auc": 0.8864421420010494,
+      "f1": 0.7893822872736294,
+      "balanced_accuracy": 0.8651369915168664,
+      "brier_score": 0.03517436423136061
+    }
+  },
+  "regression_models": {
+    "ridge": {
+      "mae": 6.7152590609753275,
+      "rmse": 11.468163649726396,
+      "r2": 0.8161749654929958
+    },
+    "xgboost_mse": {
+      "mae": 6.004852679666984,
+      "rmse": 9.964445540982332,
+      "r2": 0.8612211869530584
+    },
+    "xgboost_quantile_p50": {
+      "mae": 6.2751734617865065,
+      "rmse": 11.008226920276549,
+      "r2": 0.8306240907429405
+    },
+    "interval_80_empirical_coverage": 0.8210426179604262,
+    "interval_80_mean_width_ug_m3": 20.257028579711914
+  },
+  "uncertainty_tier_counts_test": {
+    "Low Risk": 45614,
+    "Elevated Risk": 4806,
+    "Uncertain - Monitor": 2140
+  },
+  "uncertainty_tier_observed_elevated_rate_test": {
+    "Elevated Risk": 0.8831,
+    "Low Risk": 0.0237,
+    "Uncertain - Monitor": 0.4804
+  },
+  "shap_source_group_share_pct": {
+    "persistence": 62.43,
+    "weather": 24.52,
+    "atmospheric": 10.66,
+    "fire": 2.39
+  }
+}

@@ -1,0 +1,7 @@
+ablation_subset,num_features,cls_roc_auc,cls_pr_auc,cls_f1,cls_balanced_accuracy,cls_brier_score,reg_mae,reg_rmse,reg_r2
+fire_only,17,0.7654,0.3806,0.2153,0.5597,0.0906,15.9072,24.0169,0.1938
+weather_only,15,0.9578,0.8167,0.7113,0.8093,0.0459,8.6291,13.2199,0.7557
+atmospheric_only,10,0.93,0.7427,0.635,0.7571,0.0556,9.619,15.2439,0.6752
+fire_plus_weather,32,0.9588,0.819,0.7142,0.8109,0.0457,8.6221,13.1988,0.7565
+environmental_no_persistence,42,0.9706,0.8604,0.7596,0.8419,0.0395,7.2557,11.4487,0.8168
+full_model,47,0.9782,0.8864,0.7894,0.8651,0.0352,6.0049,9.9644,0.8612

@@ -1,0 +1,76 @@
+{
+  "district": "Bahawalpur",
+  "split_strategy": "stratified_random_80_20",
+  "random_state": 42,
+  "elevated_risk_threshold_pm25_ug_m3": 55.0,
+  "date_range": "2023-01-01 to 2025-12-30",
+  "train_rows": 876,
+  "test_rows": 219,
+  "train_elevated_rate": 0.2854,
+  "test_elevated_rate": 0.2877,
+  "classification_models": {
+    "logistic_regression": {
+      "roc_auc": 0.9787342287342288,
+      "pr_auc": 0.9471378203570902,
+      "f1": 0.8524590163934426,
+      "balanced_accuracy": 0.8902625152625152,
+      "brier_score": 0.055111610272943555
+    },
+    "random_forest": {
+      "roc_auc": 0.9662189662189663,
+      "pr_auc": 0.9053707408207423,
+      "f1": 0.8235294117647058,
+      "balanced_accuracy": 0.8664529914529915,
+      "brier_score": 0.06307543247893403
+    },
+    "xgboost_raw": {
+      "roc_auc": 0.9667277167277167,
+      "pr_auc": 0.9010091638172852,
+      "f1": 0.8360655737704918,
+      "balanced_accuracy": 0.8791208791208791,
+      "brier_score": 0.07050927728414536
+    },
+    "xgboost_calibrated": {
+      "roc_auc": 0.9667277167277167,
+      "pr_auc": 0.9010091638172852,
+      "f1": 0.8333333333333334,
+      "balanced_accuracy": 0.8743894993894994,
+      "brier_score": 0.06932485031111327
+    }
+  },
+  "regression_models": {
+    "ridge": {
+      "mae": 9.631130869513475,
+      "rmse": 12.513619500377208,
+      "r2": 0.7984616204171402
+    },
+    "xgboost_mse": {
+      "mae": 8.837065892096161,
+      "rmse": 12.205923206901586,
+      "r2": 0.8082509864822593
+    },
+    "xgboost_quantile_p50": {
+      "mae": 9.434638472779156,
+      "rmse": 13.062312641161277,
+      "r2": 0.7804001595757134
+    },
+    "interval_80_empirical_coverage": 0.726027397260274,
+    "interval_80_mean_width_ug_m3": 26.058931350708008
+  },
+  "uncertainty_tier_counts_test": {
+    "Low Risk": 156,
+    "Elevated Risk": 54,
+    "Uncertain - Monitor": 9
+  },
+  "uncertainty_tier_observed_elevated_rate_test": {
+    "Elevated Risk": 0.8704,
+    "Low Risk": 0.0641,
+    "Uncertain - Monitor": 0.6667
+  },
+  "shap_source_group_share_pct": {
+    "persistence": 45.57,
+    "weather": 21.27,
+    "fire": 17.45,
+    "atmospheric": 15.71
+  }
+}
